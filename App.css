@@ -1,0 +1,51 @@
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.auth {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.auth form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+.auth input {
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.auth button {
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.post-form {
+  margin: 20px 0;
+}
+
+.post-form input {
+  margin: 5px 0;
+  padding: 10px;
+  width: 100%;
+}
+
+.post {
+  border: 1px solid #ddd;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.post img {
+  max-width: 100%;
+}
